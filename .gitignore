@@ -1,0 +1,68 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# =========================
+# Secrets and configuration
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Machine Learning artifacts
+# =========================
+mlruns/
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# =========================
+# Datasets
+# =========================
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+
+# Keep small synthetic/sample datasets in Git.
+
+# =========================
+# Logs and temporary files
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Docker
+# =========================
+# Never ignore docker-compose.yml
+# Never ignore Dockerfiles
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# =========================
+# Operating system
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini

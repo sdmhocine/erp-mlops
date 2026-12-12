@@ -1,0 +1,19 @@
+odoo-mlops/
+│
+├── ml/
+│   ├── data/
+│   ├── preprocessing/
+│   └── training/
+│
+├── api/
+├── odoo/
+├── tests/
+├── docs/
+│
+├── .github/
+│   └── workflows/
+│
+├── README.md
+├── .gitignore
+├── requirements.txt
+└── docker-compose.yml
